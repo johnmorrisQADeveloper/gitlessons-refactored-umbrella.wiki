@@ -1,2 +1,3 @@
 * [home](home)
-* [new page](new page)
+* Quick Links
+    > *  [new page](new-page)
